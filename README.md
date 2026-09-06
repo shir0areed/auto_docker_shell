@@ -1,5 +1,12 @@
 # auto_docker_shell
 
+```
+sudo apt update
+sudo apt install wget
+wget -qO- https://get.docker.com | sudo sh
+sudo usermod -aG docker $USER
+```
+
 ~/.bashrc
 ```
 if [ -z "$NO_CONTAINER" ] && command -v docker >/dev/null 2>&1; then
