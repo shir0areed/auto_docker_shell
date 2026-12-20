@@ -6,8 +6,6 @@ VIRTUAL_HOME="$BASE_DIR/container_home"
 CONTAINER_NAME="auto_docker_shell_container"
 IMAGE_NAME="auto_docker_shell_image"
 
-HOST_PWD=$(pwd)
-
 if ! docker ps --format '{{.Names}}' | grep -q "^${CONTAINER_NAME}$"; then
     echo "Initializing Linux environment..."
 
