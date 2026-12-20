@@ -1,7 +1,6 @@
 #!/bin/bash
 
 BASE_DIR=$(cd "$(dirname "$0")"; pwd)
-
 CONTAINER_NAME="auto_docker_shell_container"
 IMAGE_NAME="auto_docker_shell_image"
 
