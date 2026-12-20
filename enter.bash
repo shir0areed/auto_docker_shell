@@ -11,4 +11,3 @@ if docker exec "$CONTAINER_NAME" [ -d "$HOST_PWD" ] 2>/dev/null; then
 else
     exec docker exec -it "$CONTAINER_NAME" /bin/bash
 fi
-
