@@ -15,4 +15,3 @@ if ! docker ps --format '{{.Names}}' | grep -q "^${CONTAINER_NAME}$"; then
         -v "$HOME:/mnt/host_root$HOME" \
         "$IMAGE_NAME" tail -f /dev/null >/dev/null
 fi
-
